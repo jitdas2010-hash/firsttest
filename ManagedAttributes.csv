@@ -1,0 +1,6 @@
+# type, attribute, value, displayName, owner, requestable, classifications
+# application=Trakk ABC
+Capability,Capability,approve,,1a2a,true,
+Capability,Capability,input,,1a2a,true,
+Capability,Capability,reject,,1a2a,true,
+Capability,Capability,super,,1a2a,false,
